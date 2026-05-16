@@ -2,7 +2,7 @@
 #  port: 8081
 spring:
   application:
-    name: 1_Plan_Service
+    name: PlanService
   config:
     import: configserver:http://localhost:8084
 #  datasource:
