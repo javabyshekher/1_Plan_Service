@@ -42,4 +42,9 @@ public class PlanRestController {
         else
             return ResponseEntity.badRequest().build();
     }
+
+    @GetMapping(value = "/version")
+    public ResponseEntity<String> getVersion() {
+        return ResponseEntity.ok("version-1.0");
+    }
 }
